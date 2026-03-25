@@ -15,6 +15,7 @@ app.get('/api/status', (req, res) => {
     });
 });
 
+
 const usuariosRoutes = require('./routes/usuarios.routes');
 app.use('/api/usuarios', usuariosRoutes);
 
